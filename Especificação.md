@@ -50,15 +50,25 @@ Usuários - Podem dar notas e reviews em jogos selecionados por um administrador
 ## Objetivos não-funcionais
 
 a. A rede social deverá estar completamente operacional pelo menos 99.99% do tempo.
+
 b. O tempo fora do ar após uma falha não deverá exceder 30 minutos.
+
 c. O administrador deverá ser capaz de utilizar o sistema em seu trabalho após um treinamento de 2 dias.
+
 d. Um usuário que já sabe qual jogo lhe interessa deve ser capaz de localizar e ver a página do produto em 30 segundos.
+
 e. O número de páginas web pelas quais o usuário precisa navegar para acessar a informação do produto a partir da página principal não deve ser maior do que 2.
+
 f. A rede social deverá ser capaz de suportar 50 usuários simultâneos.
+
 g. O tempo médio para visualizar uma página web em uma conexão de 1Mbps não deverá exceder 7 segundos.
+
 h. A rede social deverá oferecer acesso protegido por senha para páginas web que são acessadas somente por administradores.
+
 i. A rede social deverá ser capaz de acomodar novos jogos sem necessidade de alterações na sua implementação.
-j. O site web do sistema deverá ser visível nos navegadores Mozilla Firefox (versão $\ge$ 75.0.0), Google Chrome (versão $\ge$ 81.0.0)
+
+j. O site web do sistema deverá ser visível nos navegadores Mozilla Firefox (versão $\ge$ 75.0.0), Google Chrome (versão $\ge$ 81.0.0).
+
 k. Os dados da rede social deverão ser persistidos em uma base de dados SQL.
 
 
