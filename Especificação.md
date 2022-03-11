@@ -21,7 +21,7 @@ O sistema deverá permitir que usuários postem e editem reviews e notas de brow
 
 ## Interessados
 
-Administradores - Podem cadastrar jogos para receber reviews ao escolher um genêro, link e descrição e obter os 5 jogos que receberam maior número de avaliações, 5 membros que realizaram o maior número de avaliações, 5 jogos que têm a maior nota média de avaliação e as 3 categorias que receberam maior número de avaliações
+Administradores - Podem cadastrar jogos para receber reviews ao escolher um genêro, link e descrição e obter os 5 jogos que receberam maior número de avaliações, 5 membros que realizaram o maior número de avaliações, 5 jogos que têm a maior nota média de avaliação e as 3 categorias que receberam maior número de avaliações.
 
 Usuários - Podem dar notas e reviews em jogos selecionados por um administrador, receber recomendações a partir de suas notas, pesquisar por jogos especificos e pelas reviews mais úteis.
 
@@ -32,9 +32,9 @@ Usuários - Podem dar notas e reviews em jogos selecionados por um administrador
 
 2. A rede social possibilitará os usuários a se cadastrarem como membros.
 
-3. A rede social mostrará os browser games a partir de buscas
+3. A rede social mostrará os browser games a partir de buscas.
 
-4. A rede social deverá possibilitar a avaliação por usuários de jogos cadastrados por administradores
+4. A rede social deverá possibilitar a avaliação por usuários de jogos cadastrados por administradores.
 
 5. A rede social deverá mostrar para o usuário a lista de avaliações de um browser game.
 
@@ -67,7 +67,7 @@ h. A rede social deverá oferecer acesso protegido por senha para páginas web q
 
 i. A rede social deverá ser capaz de acomodar novos jogos sem necessidade de alterações na sua implementação.
 
-j. O site web do sistema deverá ser visível nos navegadores Mozilla Firefox (versão $\ge$ 75.0.0), Google Chrome (versão $\ge$ 81.0.0).
+j. O site web do sistema deverá ser visível nos navegadores Mozilla Firefox, Google Chrome.
 
 k. Os dados da rede social deverão ser persistidos em uma base de dados SQL.
 
