@@ -77,7 +77,8 @@ k. Os dados da rede social deverão ser persistidos em uma base de dados SQL.
 
 ## Descrição detalhada dos casos de uso principais
 
-A. Criar uma conta
+### A. Criar uma conta
+
 Resumo: Um futuro usuário que visita a página inicial da rede social tem a opção de criar uma conta. Criando uma conta, ele poderá avaliar browser games e obter recomendações de browser games.
 Ator principal: Visitante
 Pré-condições: Nenhuma
@@ -111,7 +112,8 @@ Passo 6 (as duas entradas da senha não conferem):
 O sistema verifica que as duas entradas da senha não conferem e solicita que o visitante preencha novamente os campos com a senha desejada. O caso de uso retorna para o passo 2 do fluxo principal.
 
 
-B. Login
+### B. Login
+
 Resumo: Para avaliar e obter recomendações de browser games, que são funções restritas aos usuários da rede social, o usuário deve se autenticar.
 Ator principal: Usuário
 Pré-condições: O usuário já deve ser um membro registrado na rede social.
@@ -134,7 +136,8 @@ Passo 4 (username e/ou senha inválidos):
 O sistema verifica que o username e a senha NÃO correspondem às informações de um de seus usuários registrados e solicita que o usuário entre novamente as informações. O caso de uso retorna para o passo 2 do fluxo principal.
 
 
-C. Avaliar browser game
+### C. Avaliar browser game
+
 Resumo: O usuário irá entrar uma avaliação de um browser game que ele jogou.
 Ator principal: Membro
 Pré-condições: O usuário é um membro registrado na rede social e está autenticado no sistema.
@@ -149,7 +152,8 @@ Fluxo principal
 5. O sistema cria e registra a avaliação, e passa a levá-la em consideração ao oferecer recomendações para o usuário.
 
 
-D. Obter recomendações
+### D. Obter recomendações
+
 Resumo: O usuário deseja que o sistema ofereça recomendações de browser games com base nas avaliações que ele já fez.
 Ator principal: Membro
 Pré-condições: O usuário é um membro registrado na rede social e está autenticado no sistema.
@@ -161,7 +165,7 @@ Fluxo principal
 2. O sistema consulta as recomendações geradas para este usuário.
 3. O sistema apresenta a lista das recomendações para o usuário, onde cada recomendação apresenta os dados do browser game e um índice de recomendação (com valor na faixa de 0% a 100%).
 
-E. Cadastrar browser game
+### E. Cadastrar browser game
 
 Resumo: O administrador deseja cadastrar um jogo para que os usuários possam avaliar.
 Ator principal: Administrador
