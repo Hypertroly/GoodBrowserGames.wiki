@@ -55,9 +55,9 @@ b. O tempo fora do ar após uma falha não deverá exceder 30 minutos.
 
 c. O administrador deverá ser capaz de utilizar o sistema em seu trabalho após um treinamento de 2 dias.
 
-d. Um usuário que já sabe qual jogo lhe interessa deve ser capaz de localizar e ver a página do produto em 30 segundos.
+d. Um usuário que já sabe qual jogo lhe interessa deve ser capaz de localizar e ver a página do jogo em 30 segundos.
 
-e. O número de páginas web pelas quais o usuário precisa navegar para acessar a informação do produto a partir da página principal não deve ser maior do que 2.
+e. O número de páginas web pelas quais o usuário precisa navegar para acessar a informação do jogo a partir da página principal não deve ser maior do que 2.
 
 f. A rede social deverá ser capaz de suportar 50 usuários simultâneos.
 
