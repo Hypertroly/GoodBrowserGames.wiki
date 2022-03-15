@@ -200,7 +200,7 @@ O banco de dados será relacional e também feito em Mysql, pelo mesmo motivo da
 
 ## Diagrama de classes
 
-![dasdsaled](https://user-images.githubusercontent.com/43524597/158281545-cfae2423-2d52-42b8-87ba-a6b520e9e9f3.png)
+![Screenshot_7](https://user-images.githubusercontent.com/43524597/158284264-b4a2c340-bf61-431e-8042-ba86180c5f27.png)
 
 
 ## Diagrama de sequência
