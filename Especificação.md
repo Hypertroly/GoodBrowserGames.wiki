@@ -194,8 +194,24 @@ O sistema exibe uma mensagem alertando o administrador que um jogo com esse nome
 
 ## Lista de decisões de arquitetura
 
+Foi decidido
 
 ## Diagrama de classes
 
+![dasdsaled](https://user-images.githubusercontent.com/43524597/158281545-cfae2423-2d52-42b8-87ba-a6b520e9e9f3.png)
+
 
 ## Diagrama de sequência
+
+### Login
+
+![sadsaded](https://user-images.githubusercontent.com/43524597/158281612-6fc23692-091b-402a-9f1f-ba72ab9e9d85.png)
+
+### Review
+
+![asdsaded](https://user-images.githubusercontent.com/43524597/158281652-d1f9682a-be07-4181-997e-dc556ad7ba9e.png)
+
+### Recomendações
+
+![Screenshot_6](https://user-images.githubusercontent.com/43524597/158281668-d1e93846-f5ec-4d43-b79e-2fec20e27fe2.png)
+
