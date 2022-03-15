@@ -194,7 +194,9 @@ O sistema exibe uma mensagem alertando o administrador que um jogo com esse nome
 
 ## Lista de decisões de arquitetura
 
-Foi decidido
+Decidimos usar, para o frontend, HTML, CSS e Javascript, por serem linguagens padrões para a criação de aplicações web, como uma rede social.
+Para o backend, decidimos usar Java, por ser uma linguagem a qual temos mais experiência, por usarmos muito no curso.
+O banco de dados será relacional e também feito em Mysql, pelo mesmo motivo dado acima.
 
 ## Diagrama de classes
 
